@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Java script </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portfolio</title>
+
+    <style>
+
+        /* Reset some styles */
+
+        * {
+
+            box-sizing: border-box;
+
+            margin: 0;
+
+            padding: 0;
+
+        }
+
+        body {
+
+            font-family: 'Arial', sans-serif;
+
+            line-height: 1.6;
+
+            color: #333;
+
+        }
+
+        header {
+
+            background: #4CAF50;
+
+            color: white;
+
+            padding: 40px 20px;
+
+            text-align: center;
+
+        }
+
+        nav {
+
+            background: #333;
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            padding: 14px 20px;
+
+            text-decoration: none;
+
+            display: block;
+
+        }
+
+        nav a:hover {
+
+            background: #4CAF50;
+
+            color: white;
+
+        }
+
+        section {
+
+            padding: 50px 20px;
+
+            max-width: 1000px;
+
+            margin: auto;
+
+        }
+
+        h2 {
+
+            color: #4CAF50;
+
+            margin-bottom: 20px;
+
+        }
+
+        .projects {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 20px;
+
+        }
+
+        .project {
+
+            border: 1px solid #ccc;
+
+            padding: 20px;
+
+            flex: 1 1 45%;
+
+            transition: transform 0.3s, box-shadow 0.3s;
+
+        }
+
+        .project:hover {
+
+            transform: scale(1.05);
+
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+
+        }
+
+        .skills ul {
+
+            list-style-type: square;
+
+            margin-left: 20px;
+
+        }
+
+        footer {
+
+            text-align: center;
+
+            padding: 20px;
+
+            background: #333;
+
+            color: white;
+
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+
+            .projects {
+
+                flex-direction: column;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>sowmitha</h1>
+
+        <p>I am a student</p>
+
+    </header>
+
+    <nav>
+
+        <a href="#about">About</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>Hello! I'm sowmitha, I am persuing my bachelor in information technology,I am very passionate about learning technical skill.</p>
+
+    </section>
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div id="projectContainer" class="projects">
+
+            <div class="project" data-type="web">
+
+                <h3>Coming soon I am excited to work with many projects.</h3>
+
+   
+
+            </div>
+
+        </div>
+
+        <div style="margin-top: 20px;">
+
+            <button onclick="filterProjects('all')">All</button>
+
+            <button onclick="filterProjects('web')">Web</button>
+
+            <button onclick="filterProjects('game')">Games</button>
+
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+            <ul>
+
+                <li>c programming</li>
+
+                <li>Java</li>
+
+                <li>c++</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>Email: sowmi@gmail.com</p>
+
+        <p>LinkedIn: <a href="https://linkedin.com/in/sowmitha" target="_blank">linkedin.com/in/sowmitha</a></p>
+
+    </section>
+
+    <footer>
+
+        <p>&copy; 2025 sowmitha All rights reserved.</p>
+
+    </footer>
+
+    <script>
+
+        // Smooth scroll for navigation
+
+        document.querySelectorAll('nav a').forEach(link => {
+
+            link.addEventListener('click', function(e){
+
+                e.preventDefault();
+
+                const target = document.querySelector(this.getAttribute('href'));
+
+                target.scrollIntoView({ behavior: 'smooth' });
+
+            });
+
+        });
+
+        // Project filter
+
+        function filterProjects(type) {
+
+            const projects = document.querySelectorAll('.project');
+
+            projects.forEach(project => {
+
+                if(type === 'all' || project.dataset.type === type){
+
+                    project.style.display = 'block';
+
+                } else {
+
+                    project.style.display = 'none';
+
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
